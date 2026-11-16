@@ -1,0 +1,1 @@
+Generated from [`docs/`](https://github.com/andreilupu/mcp-adapter/tree/try/docs-to-wiki/docs) at [`92bcce4`](https://github.com/andreilupu/mcp-adapter/commit/92bcce4c37ec422874fa2b35bb7f609ad13187f6). Edit the docs in the repository, not here.
